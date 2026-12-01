@@ -1,0 +1,144 @@
+# Louis Studios designer (MCP)
+
+A hosted MCP server that lets your coding agent design a React site: it asks about your brand,
+offers three design directions, builds whole pages and fits animated components to your colours,
+type and motion. Then it checks each page.
+
+![The agents page on studios.lou15.com](assets/agents.jpg)
+
+This repo holds the connect files only. The server is hosted at `https://studios.lou15.com/mcp`.
+It is not open source, and the components are licensed, not free to copy. What you get here is
+the fastest way to plug it into your tool.
+
+- Site: https://studios.lou15.com/agents?ref=github
+- Library, every component running live: https://studios.lou15.com/library?ref=github
+- Official MCP Registry name: `com.lou15.studios/designer`
+- Listed on Glama: https://glama.ai/mcp/connectors/com.lou15.studios/designer
+
+## What it costs, plainly
+
+- You need a Louis Studios account. A free one works.
+- Planning, design directions, previews and page layouts cost nothing.
+- Each component your agent installs costs coins: 1 for most, 2 to 5 for a Studio exclusive.
+- A free account gets 2 coins a month. Pro is 20, 40 or 80 coins a month, from $4.90. Max has no
+  limit.
+- Installing the same component again within 30 days is free.
+- Components paid for with free coins are for personal use. Paid plans and bought coins cover
+  commercial use. License: https://studios.lou15.com/license
+
+## Connect
+
+Make a key first: log in at https://studios.lou15.com/account and open Agent access. A key starts
+with `lsk_`. You can hold five and revoke any of them.
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http louis-studios https://studios.lou15.com/mcp --header "Authorization: Bearer lsk_your_key"
+```
+
+**Cursor**, in `.cursor/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "louis-studios": {
+      "url": "https://studios.lou15.com/mcp",
+      "headers": { "Authorization": "Bearer lsk_your_key" }
+    }
+  }
+}
+```
+
+**Codex**, in `~/.codex/config.toml`
+
+```toml
+[mcp_servers.louis-studios]
+url = "https://studios.lou15.com/mcp"
+http_headers = { "Authorization" = "Bearer lsk_your_key" }
+```
+
+**VS Code**, in `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "louis-studios": {
+      "type": "http",
+      "url": "https://studios.lou15.com/mcp",
+      "headers": { "Authorization": "Bearer lsk_your_key" }
+    }
+  }
+}
+```
+
+**Any other MCP client**
+
+| | |
+| --- | --- |
+| Address | `https://studios.lou15.com/mcp` |
+| Transport | Streamable HTTP |
+| Auth | `Authorization: Bearer lsk_your_key` |
+
+`initialize` and `tools/list` answer without a key, so you can look before you sign up. Every
+tool call needs a key.
+
+## Then say what you want
+
+```text
+Use the Louis Studios designer. This is a landing page for a tea house in Kyoto. Calm and warm.
+Show me three directions first.
+```
+
+Your agent calls `design_options`, you pick one, and it goes from there.
+
+## The 23 tools
+
+| Tool | What it does |
+| --- | --- |
+| `design_options` | Three design directions from a brief |
+| `set_direction` | Saves the direction you picked and returns the theme CSS |
+| `adjust_direction` | Changes the look in plain words: "warmer", "square corners", "slower" |
+| `plan_site` | Maps a brief to pages and the blocks on each |
+| `compose_page` | One page as finished TSX files |
+| `compose_block` | One block: nav, hero, features, pricing, questions, footer and more |
+| `review_page` | Checks contrast, phone width, alt text, reduced motion and stray colours |
+| `fit_preview` | Says what fitting will change in a component, before you pay for it |
+| `fit_component` | Installs a component fitted to the direction |
+| `search_components` | Search by words, category and colour |
+| `get_component` | Every prop of one component |
+| `preview_component` | A still of a component, with links to its page and video |
+| `browse_rooms` | The rooms of the studio and what each is for |
+| `get_icons` | Icons in the site's stroke and colours |
+| `get_dots` | Dot accents in the site's palette |
+| `make_mark` | A simple mark for the brand |
+| `account_status` | Plan, coins left and what is unlocked |
+| `create_direction`, `update_direction`, `compose_section`, `recommend_components`, `tailor_component`, `install_component` | The first version of the designer. Still works |
+
+## What a component is
+
+![The library](assets/library.jpg)
+
+More than 330 animated React components. Each one is a single TSX file with React 18 as its only
+dependency. No install step and no build plugin.
+
+## Where it falls short
+
+- It writes React with TSX. No Vue, Svelte or plain HTML.
+- Pages are laid out for Next.js and Vite React.
+- It needs an account and a key. There is no OAuth sign-in yet.
+- One person builds this. If something breaks, mail support@lou15.com and I will answer.
+
+## Files here
+
+| File | For |
+| --- | --- |
+| `.mcp.json` | Tools that read a plugin repo |
+| `server.json` | The entry in the official MCP Registry |
+| `llms-install.md` | Steps an agent can follow to connect itself |
+| `assets/logo.png` | 400 x 400 logo |
+
+The files in this repo are MIT licensed. The server and the components are not: see
+https://studios.lou15.com/license.
+
+Made by Louis Nordbø, Norway.

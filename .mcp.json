@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "louis-studios": {
+      "type": "http",
+      "url": "https://studios.lou15.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LOUIS_STUDIOS_KEY}"
+      }
+    }
+  }
+}
