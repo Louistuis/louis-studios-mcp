@@ -20,8 +20,7 @@ the fastest way to plug it into your tool.
 - You need a Louis Studios account. A free one works.
 - Planning, design directions, previews and page layouts cost nothing.
 - Each component your agent installs costs coins: 1 for most, 2 to 5 for a Studio exclusive.
-- A free account gets 2 coins a month. Pro is 20, 40 or 80 coins a month, from $4.90. Max has no
-  limit.
+- A free account gets 2 coins a month. Unlimited has no limit, for $9.90 a month.
 - Installing the same component again within 30 days is free.
 - Components paid for with free coins are for personal use. Paid plans and bought coins cover
   commercial use. License: https://studios.lou15.com/license
