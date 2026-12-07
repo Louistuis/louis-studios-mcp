@@ -9,5 +9,5 @@ animated components fitted to the user's brand.
 - Call `review_page` before you show a page, and fix every finding marked high.
 - Planning, directions, previews and page layouts cost nothing. Each installed component costs
   coins from the user's account, so install only what the site uses.
-- If a tool says the key is missing, send the user to https://studios.lou15.com/account
+- If a tool says the key is missing, send the user to https://louisstudios.dev/account
   (Agent access) and ask them to run `gemini extensions config louis-studios`.

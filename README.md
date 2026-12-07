@@ -4,14 +4,15 @@ A hosted MCP server that lets your coding agent design a React site: it asks abo
 offers three design directions, builds whole pages and fits animated components to your colours,
 type and motion. Then it checks each page.
 
-![The agents page on studios.lou15.com](assets/agents.jpg)
+![The agents page on louisstudios.dev](assets/agents.jpg)
 
-This repo holds the connect files only. The server is hosted at `https://studios.lou15.com/mcp`.
+This repo holds the connect files only. The server is hosted at `https://louisstudios.dev/mcp`.
+The old address, `https://studios.lou15.com/mcp`, keeps working for setups made before the move.
 It is not open source, and the components are licensed, not free to copy. What you get here is
 the fastest way to plug it into your tool.
 
-- Site: https://studios.lou15.com/agents?ref=github
-- Library, every component running live: https://studios.lou15.com/library?ref=github
+- Site: https://louisstudios.dev/agents?ref=github
+- Library, every component running live: https://louisstudios.dev/library?ref=github
 - Official MCP Registry name: `com.lou15.studios/designer`
 - Listed on Glama: https://glama.ai/mcp/connectors/com.lou15.studios/designer
 
@@ -23,11 +24,11 @@ the fastest way to plug it into your tool.
 - A free account gets 2 coins a month. Unlimited has no limit, for $9.90 a month.
 - Installing the same component again within 30 days is free.
 - Components paid for with free coins are for personal use. Paid plans and bought coins cover
-  commercial use. License: https://studios.lou15.com/license
+  commercial use. License: https://louisstudios.dev/license
 
 ## Connect
 
-Make a key first: log in at https://studios.lou15.com/account and open Agent access. A key starts
+Make a key first: log in at https://louisstudios.dev/account and open Agent access. A key starts
 with `lsk_`. You can hold five and revoke any of them.
 
 **Claude Code, as a plugin**
@@ -57,7 +58,7 @@ It asks for your key once and keeps it with the extension. Change it later with
 **Claude Code, by hand**
 
 ```bash
-claude mcp add --transport http louis-studios https://studios.lou15.com/mcp --header "Authorization: Bearer lsk_your_key"
+claude mcp add --transport http louis-studios https://louisstudios.dev/mcp --header "Authorization: Bearer lsk_your_key"
 ```
 
 **Cursor**, in `.cursor/mcp.json`
@@ -66,7 +67,7 @@ claude mcp add --transport http louis-studios https://studios.lou15.com/mcp --he
 {
   "mcpServers": {
     "louis-studios": {
-      "url": "https://studios.lou15.com/mcp",
+      "url": "https://louisstudios.dev/mcp",
       "headers": { "Authorization": "Bearer lsk_your_key" }
     }
   }
@@ -77,7 +78,7 @@ claude mcp add --transport http louis-studios https://studios.lou15.com/mcp --he
 
 ```toml
 [mcp_servers.louis-studios]
-url = "https://studios.lou15.com/mcp"
+url = "https://louisstudios.dev/mcp"
 http_headers = { "Authorization" = "Bearer lsk_your_key" }
 ```
 
@@ -88,7 +89,7 @@ http_headers = { "Authorization" = "Bearer lsk_your_key" }
   "servers": {
     "louis-studios": {
       "type": "http",
-      "url": "https://studios.lou15.com/mcp",
+      "url": "https://louisstudios.dev/mcp",
       "headers": { "Authorization": "Bearer lsk_your_key" }
     }
   }
@@ -99,7 +100,7 @@ http_headers = { "Authorization" = "Bearer lsk_your_key" }
 
 | | |
 | --- | --- |
-| Address | `https://studios.lou15.com/mcp` |
+| Address | `https://louisstudios.dev/mcp` |
 | Transport | Streamable HTTP |
 | Auth | `Authorization: Bearer lsk_your_key` |
 
@@ -167,6 +168,6 @@ dependency. No install step and no build plugin.
 | `assets/logo.png` | 400 x 400 logo |
 
 The files in this repo are MIT licensed. The server and the components are not: see
-https://studios.lou15.com/license.
+https://louisstudios.dev/license.
 
 Made by Louis Nordbø, Norway.

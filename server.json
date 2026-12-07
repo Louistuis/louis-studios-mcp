@@ -4,15 +4,15 @@
   "title": "Louis Studios",
   "description": "Designs React sites with animated components fitted to your brand, then checks each page.",
   "version": "2.0.2",
-  "websiteUrl": "https://studios.lou15.com/agents",
+  "websiteUrl": "https://louisstudios.dev/agents",
   "icons": [
     {
-      "src": "https://studios.lou15.com/favicon.svg",
+      "src": "https://louisstudios.dev/favicon.svg",
       "mimeType": "image/svg+xml",
       "sizes": ["any"]
     },
     {
-      "src": "https://studios.lou15.com/apple-touch-icon.png",
+      "src": "https://louisstudios.dev/apple-touch-icon.png",
       "mimeType": "image/png",
       "sizes": ["180x180"]
     }
@@ -20,17 +20,17 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://studios.lou15.com/mcp",
+      "url": "https://louisstudios.dev/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Your Louis Studios agent key, sent as a bearer token. Any account can make one, Free included, under Agent access at https://studios.lou15.com/account.",
+          "description": "Your Louis Studios agent key, sent as a bearer token. Any account can make one, Free included, under Agent access at https://louisstudios.dev/account.",
           "isRequired": true,
           "isSecret": true,
           "value": "Bearer {louis_studios_key}",
           "variables": {
             "louis_studios_key": {
-              "description": "Louis Studios agent key (starts with lsk_). Make one under Agent access at https://studios.lou15.com/account.",
+              "description": "Louis Studios agent key (starts with lsk_). Make one under Agent access at https://louisstudios.dev/account.",
               "isRequired": true,
               "isSecret": true,
               "placeholder": "lsk_..."
@@ -44,8 +44,8 @@
     "io.modelcontextprotocol.registry/publisher-provided": {
       "com.lou15.studios": {
         "auth": ["api-key"],
-        "docs": "https://studios.lou15.com/agents",
-        "pricing": "https://studios.lou15.com/pro",
+        "docs": "https://louisstudios.dev/agents",
+        "pricing": "https://louisstudios.dev/pro",
         "support": "support@lou15.com"
       }
     }

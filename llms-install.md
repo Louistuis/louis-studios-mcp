@@ -3,11 +3,11 @@
 This is a hosted MCP server. There is nothing to clone, build or run.
 
 1. Ask the user for their Louis Studios agent key. It starts with `lsk_`. If they have none, send
-   them to https://studios.lou15.com/account (Agent access). A free account works. Never invent a
+   them to https://louisstudios.dev/account (Agent access). A free account works. Never invent a
    key.
 2. Add a remote MCP server to the user's MCP settings:
    - Name: `louis-studios`
-   - URL: `https://studios.lou15.com/mcp`
+   - URL: `https://louisstudios.dev/mcp`
    - Transport: Streamable HTTP
    - Header: `Authorization: Bearer <the key>`
 3. Check it: `tools/list` should return 26 tools, and `account_status` should name the account.
