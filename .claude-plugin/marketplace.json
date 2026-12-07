@@ -1,0 +1,27 @@
+{
+  "name": "louis-studios",
+  "owner": {
+    "name": "Louis Studios",
+    "email": "support@lou15.com"
+  },
+  "metadata": {
+    "description": "The Louis Studios designer for Claude Code: animated React components fitted to your brand.",
+    "version": "2.0.2"
+  },
+  "plugins": [
+    {
+      "name": "louis-studios",
+      "source": "./",
+      "description": "Designs React sites with animated components fitted to your brand, then checks each page.",
+      "version": "2.0.2",
+      "author": {
+        "name": "Louis Studios"
+      },
+      "homepage": "https://studios.lou15.com/agents?ref=plugin",
+      "repository": "https://github.com/Louistuis/louis-studios-mcp",
+      "license": "MIT",
+      "keywords": ["design", "react", "ui-components", "animation", "mcp"],
+      "category": "design"
+    }
+  ]
+}

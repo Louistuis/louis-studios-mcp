@@ -1,0 +1,23 @@
+{
+  "name": "louis-studios",
+  "version": "2.0.2",
+  "description": "Designs React sites with animated components fitted to your brand, then checks each page.",
+  "mcpServers": {
+    "louis-studios": {
+      "httpUrl": "https://studios.lou15.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LOUIS_STUDIOS_KEY}"
+      },
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "Agent key",
+      "description": "Your Louis Studios agent key (starts with lsk_). Make one under Agent access at https://studios.lou15.com/account. A free account works.",
+      "envVar": "LOUIS_STUDIOS_KEY",
+      "sensitive": true
+    }
+  ]
+}

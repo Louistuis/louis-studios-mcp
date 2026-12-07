@@ -30,7 +30,31 @@ the fastest way to plug it into your tool.
 Make a key first: log in at https://studios.lou15.com/account and open Agent access. A key starts
 with `lsk_`. You can hold five and revoke any of them.
 
-**Claude Code**
+**Claude Code, as a plugin**
+
+```bash
+export LOUIS_STUDIOS_KEY=lsk_your_key
+```
+
+Then, inside Claude Code:
+
+```text
+/plugin install louis-studios --marketplace Louistuis/louis-studios-mcp
+```
+
+On an older Claude Code, run `/plugin marketplace add Louistuis/louis-studios-mcp` first, then
+`/plugin install louis-studios@louis-studios`.
+
+**Gemini CLI, as an extension**
+
+```bash
+gemini extensions install https://github.com/Louistuis/louis-studios-mcp
+```
+
+It asks for your key once and keeps it with the extension. Change it later with
+`gemini extensions config louis-studios`.
+
+**Claude Code, by hand**
 
 ```bash
 claude mcp add --transport http louis-studios https://studios.lou15.com/mcp --header "Authorization: Bearer lsk_your_key"
@@ -91,7 +115,7 @@ Show me three directions first.
 
 Your agent calls `design_options`, you pick one, and it goes from there.
 
-## The 23 tools
+## The 26 tools
 
 | Tool | What it does |
 | --- | --- |
@@ -112,13 +136,16 @@ Your agent calls `design_options`, you pick one, and it goes from there.
 | `get_dots` | Dot accents in the site's palette |
 | `make_mark` | A simple mark for the brand |
 | `account_status` | Plan, coins left and what is unlocked |
+| `remix_preview` | What a component is made of and what you could reshape in its code |
+| `remix_component` | Installs a component as code you are free to rework for this project |
+| `check_remix` | Checks a reworked file and says what to fix |
 | `create_direction`, `update_direction`, `compose_section`, `recommend_components`, `tailor_component`, `install_component` | The first version of the designer. Still works |
 
 ## What a component is
 
 ![The library](assets/library.jpg)
 
-More than 330 animated React components. Each one is a single TSX file with React 18 as its only
+More than 400 animated React components. Each one is a single TSX file with React 18 as its only
 dependency. No install step and no build plugin.
 
 ## Where it falls short
@@ -133,6 +160,8 @@ dependency. No install step and no build plugin.
 | File | For |
 | --- | --- |
 | `.mcp.json` | Tools that read a plugin repo |
+| `.claude-plugin/` | The Claude Code plugin and its marketplace entry |
+| `gemini-extension.json`, `GEMINI.md` | The Gemini CLI extension |
 | `server.json` | The entry in the official MCP Registry |
 | `llms-install.md` | Steps an agent can follow to connect itself |
 | `assets/logo.png` | 400 x 400 logo |
