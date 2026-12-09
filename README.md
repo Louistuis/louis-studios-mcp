@@ -2,7 +2,7 @@
 
 A hosted MCP server that lets your coding agent design a React site: it asks about your brand,
 offers three design directions, builds whole pages and fits animated components to your colours,
-type and motion. Then it checks each page.
+type and motion. Then it checks each page, and shoots your app or site on iPhone and MacBook.
 
 ![The agents page on louisstudios.dev](assets/agents.jpg)
 
@@ -21,8 +21,10 @@ the fastest way to plug it into your tool.
 - You need a Louis Studios account. A free one works.
 - Planning, design directions, previews and page layouts cost nothing.
 - Each component your agent installs costs coins: 1 for most, 2 to 5 for a Studio exclusive.
-- A free account gets 2 coins a month. Unlimited has no limit, for $9.90 a month.
+- A free account gets 3 coins a month. Unlimited has no limit, for $12.90 a month.
 - Installing the same component again within 30 days is free.
+- Showroom shoots: 2 coins for 3 photos, 1 coin per 5 seconds of video, free previews, nothing
+  on Unlimited.
 - Components paid for with free coins are for personal use. Paid plans and bought coins cover
   commercial use. License: https://louisstudios.dev/license
 
@@ -116,7 +118,7 @@ Show me three directions first.
 
 Your agent calls `design_options`, you pick one, and it goes from there.
 
-## The 26 tools
+## The 28 tools
 
 | Tool | What it does |
 | --- | --- |
@@ -140,7 +142,20 @@ Your agent calls `design_options`, you pick one, and it goes from there.
 | `remix_preview` | What a component is made of and what you could reshape in its code |
 | `remix_component` | Installs a component as code you are free to rework for this project |
 | `check_remix` | Checks a reworked file and says what to fix |
+| `showroom_options` | The Showroom: devices, finishes, shots, 30 camera moves, lights and kits |
+| `showroom_shoot` | Plans brand photos and videos of your design on iPhone or MacBook, and gives one command that renders them on your machine |
 | `create_direction`, `update_direction`, `compose_section`, `recommend_components`, `tailor_component`, `install_component` | The first version of the designer. Still works |
+
+## Showroom
+
+![Showroom: the studio page itself, shot on iPhone 18 Pro Max](assets/showroom.jpg)
+
+Your agent plans the shoot: device and finish, light or brand colour, any camera angle, a kit of
+shots for social or a launch, a video move or its own keyframes. `showroom_shoot` answers with one
+command. Run it in your project and it renders PNGs and an MP4 on your own machine, in your own
+Chrome, Edge or Chromium without a window, on your graphics card. The screen shows a file, an image
+link or a website, localhost included, and none of it is sent to the studio. It needs Node 18 or
+later.
 
 ## What a component is
 
@@ -154,6 +169,8 @@ dependency. No install step and no build plugin.
 - It writes React with TSX. No Vue, Svelte or plain HTML.
 - Pages are laid out for Next.js and Vite React.
 - It needs an account and a key. There is no OAuth sign-in yet.
+- Showroom renders on your machine, so it needs Node 18+ and a Chromium browser there. Without a
+  graphics card it still works, slowly.
 - One person builds this. If something breaks, mail support@lou15.com and I will answer.
 
 ## Files here

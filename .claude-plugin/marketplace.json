@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "The Louis Studios designer for Claude Code: animated React components fitted to your brand.",
-    "version": "2.0.2"
+    "version": "4.0.0"
   },
   "plugins": [
     {
       "name": "louis-studios",
       "source": "./",
-      "description": "Designs React sites with animated components fitted to your brand, then checks each page.",
-      "version": "2.0.2",
+      "description": "Designs React sites fitted to your brand, checks each page and shoots it on iPhone and MacBook.",
+      "version": "4.0.0",
       "author": {
         "name": "Louis Studios"
       },

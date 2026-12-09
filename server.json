@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.lou15.studios/designer",
   "title": "Louis Studios",
-  "description": "Designs React sites with animated components fitted to your brand, then checks each page.",
-  "version": "2.0.2",
+  "description": "Designs React sites fitted to your brand, checks each page and shoots it on iPhone and MacBook.",
+  "version": "4.0.0",
   "websiteUrl": "https://louisstudios.dev/agents",
   "icons": [
     {

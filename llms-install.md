@@ -10,7 +10,7 @@ This is a hosted MCP server. There is nothing to clone, build or run.
    - URL: `https://louisstudios.dev/mcp`
    - Transport: Streamable HTTP
    - Header: `Authorization: Bearer <the key>`
-3. Check it: `tools/list` should return 26 tools, and `account_status` should name the account.
+3. Check it: `tools/list` should return 28 tools, and `account_status` should name the account.
 4. To design a site, call `design_options` with the brief and show the user the three directions.
 
 Planning, directions, previews and page layouts cost nothing. Each installed component costs
