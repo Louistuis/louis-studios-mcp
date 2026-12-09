@@ -46,7 +46,7 @@
         "auth": ["api-key"],
         "docs": "https://louisstudios.dev/agents",
         "pricing": "https://louisstudios.dev/pro",
-        "support": "support@lou15.com"
+        "support": "support@louisstudios.dev"
       }
     }
   }

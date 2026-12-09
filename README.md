@@ -171,7 +171,7 @@ dependency. No install step and no build plugin.
 - It needs an account and a key. There is no OAuth sign-in yet.
 - Showroom renders on your machine, so it needs Node 18+ and a Chromium browser there. Without a
   graphics card it still works, slowly.
-- One person builds this. If something breaks, mail support@lou15.com and I will answer.
+- One person builds this. If something breaks, mail support@louisstudios.dev and I will answer.
 
 ## Files here
 
