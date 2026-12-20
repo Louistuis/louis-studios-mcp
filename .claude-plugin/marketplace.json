@@ -19,7 +19,7 @@
       },
       "homepage": "https://louisstudios.dev/agents?ref=plugin",
       "repository": "https://github.com/Louistuis/louis-studios-mcp",
-      "license": "MIT",
+      "license": "LicenseRef-MITNC-1.0",
       "keywords": ["design", "react", "ui-components", "animation", "mcp"],
       "category": "design"
     }

@@ -184,7 +184,7 @@ dependency. No install step and no build plugin.
 | `llms-install.md` | Steps an agent can follow to connect itself |
 | `assets/logo.png` | 400 x 400 logo |
 
-The files in this repo are MIT licensed. The server and the components are not: see
-https://louisstudios.dev/license.
+The files in this repo use [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). The server and the components
+have [separate terms](https://louisstudios.dev/license).
 
 Made by Louis Nordbø, Norway.
