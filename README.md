@@ -13,6 +13,8 @@ the fastest way to plug it into your tool.
 
 - Site: https://louisstudios.dev/agents?ref=github
 - Library, every component running live: https://louisstudios.dev/library?ref=github
+- Showroom, your app or site on iPhone and MacBook: https://louisstudios.dev/showroom
+- Services, a custom React component for $149 or landing pages from $249: https://louisstudios.dev/services
 - Official MCP Registry name: `com.lou15.studios/designer`
 - Listed on Glama: https://glama.ai/mcp/connectors/com.lou15.studios/designer
 
@@ -21,7 +23,7 @@ the fastest way to plug it into your tool.
 - You need a Louis Studios account. A free one works.
 - Planning, design directions, previews and page layouts cost nothing.
 - Each component your agent installs costs coins: 1 for most, 2 to 5 for a Studio exclusive.
-- A free account gets 3 coins a month. Unlimited has no limit, for $12.90 a month.
+- A free account gets 3 free coins a month, no card needed. Unlimited has no limit, for $12.90 a month.
 - Installing the same component again within 30 days is free.
 - Showroom shoots: 2 coins for 3 photos, 1 coin per 5 seconds of video, free previews, nothing
   on Unlimited.
@@ -118,7 +120,7 @@ Show me three directions first.
 
 Your agent calls `design_options`, you pick one, and it goes from there.
 
-## The 28 tools
+## The 33 tools
 
 | Tool | What it does |
 | --- | --- |
@@ -135,6 +137,9 @@ Your agent calls `design_options`, you pick one, and it goes from there.
 | `get_component` | Every prop of one component |
 | `preview_component` | A still of a component, with links to its page and video |
 | `browse_rooms` | The rooms of the studio and what each is for |
+| `library_map` | The way into the library: what each role holds, its strongest picks, and the rooms and collections |
+| `find_component` | Say what the UI must do and get the pieces that fit, ranked, each with why |
+| `component_guide` | Read before installing: what one to six components are for, when to avoid them, and how they sit together |
 | `get_icons` | Icons in the site's stroke and colours |
 | `get_dots` | Dot accents in the site's palette |
 | `make_mark` | A simple mark for the brand |
@@ -144,6 +149,8 @@ Your agent calls `design_options`, you pick one, and it goes from there.
 | `check_remix` | Checks a reworked file and says what to fix |
 | `showroom_options` | The Showroom: devices, finishes, shots, 30 camera moves, lights and kits |
 | `showroom_shoot` | Plans brand photos and videos of your design on iPhone or MacBook, and gives one command that renders them on your machine |
+| `read_canvas` | Reads the current project on the board at louisstudios.dev/agents |
+| `canvas_notes` | Reads earlier feedback left on the board, and marks a note done once it is applied |
 | `create_direction`, `update_direction`, `compose_section`, `recommend_components`, `tailor_component`, `install_component` | The first version of the designer. Still works |
 
 ## Showroom
@@ -161,7 +168,7 @@ later.
 
 ![The library](assets/library.jpg)
 
-More than 400 animated React components. Each one is a single TSX file with React 18 as its only
+706 animated React components. Each one is a single TSX file with React 18 as its only
 dependency. No install step and no build plugin.
 
 ## Where it falls short
